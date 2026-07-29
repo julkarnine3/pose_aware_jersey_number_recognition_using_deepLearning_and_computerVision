@@ -23,7 +23,7 @@ Both pipelines are evaluated on the **SoccerNet SN-Jersey 2023** dataset, with t
 
 | Role | Name |
 |---|---|
-| Author | Julkarnine Tarek — [GitHub](https://github.com/julkarnine3) · [LinkedIn](https://linkedin.com/in/julkarninetarek/) |
+| Author | Julkar Nine Mohammad Tarek — [GitHub](https://github.com/julkarnine3) · [LinkedIn](https://linkedin.com/in/julkarninetarek/) |
 | Author | Muhammad Nayeemul Hasan Chy |
 | Supervisor | Tamim Hossain, Lecturer, Dept. of CSE, Premier University Chattogram |
 
