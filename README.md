@@ -6,6 +6,7 @@ Undergraduate thesis project — Dept. of Computer Science & Engineering, Premie
 
 [![Python](https://img.shields.io/badge/Python-3.x-blue)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-DL-orange)](https://pytorch.org/)
+[![Computer Vision](https://img.shields.io/badge/Computer%20Vision-CV-blueviolet)](https://en.wikipedia.org/wiki/Computer_vision)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 ---
